@@ -3473,64 +3473,64 @@
             },
             "lg": {
               "$type": "dimension",
-              "$value": "1.5625rem",
+              "$value": "1.40625rem",
               "$description": "{basis.text.font-size.min.lg} * {basis.text.line-height.lg}"
             },
             "xl": {
               "$type": "dimension",
-              "$value": "1.875rem",
+              "$value": "1.5625rem",
               "$description": "{basis.text.font-size.min.xl} * {basis.text.line-height.xl}"
             },
             "2xl": {
               "$type": "dimension",
-              "$value": "2.1875rem",
+              "$value": "1.875rem",
               "$description": "{basis.text.font-size.min.2xl} * {basis.text.line-height.2xl}"
             },
             "3xl": {
               "$type": "dimension",
-              "$value": "2.5rem",
+              "$value": "2.1875rem",
               "$description": "{basis.text.font-size.min.3xl} * {basis.text.line-height.3xl}"
             },
             "4xl": {
               "$type": "dimension",
-              "$value": "3.125rem",
+              "$value": "2.5rem",
               "$description": "{basis.text.font-size.min.4xl} * {basis.text.line-height.4xl}"
             }
           },
           "max": {
             "sm": {
               "$type": "dimension",
-              "$value": "1.640625rem",
+              "$value": "1.3125rem",
               "$description": "{basis.text.font-size.max.sm} * {basis.text.line-height.sm}"
             },
             "md": {
               "$type": "dimension",
-              "$value": "1.875rem",
+              "$value": "1.5rem",
               "$description": "{basis.text.font-size.max.md} * {basis.text.line-height.md}"
             },
             "lg": {
               "$type": "dimension",
-              "$value": "1.953125rem",
+              "$value": "1.40625rem",
               "$description": "{basis.text.font-size.max.lg} * {basis.text.line-height.lg}"
             },
             "xl": {
               "$type": "dimension",
-              "$value": "2.34375rem",
+              "$value": "1.5625rem",
               "$description": "{basis.text.font-size.max.xl} * {basis.text.line-height.xl}"
             },
             "2xl": {
               "$type": "dimension",
-              "$value": "2.734375rem",
+              "$value": "1.875rem",
               "$description": "{basis.text.font-size.max.2xl} * {basis.text.line-height.2xl}"
             },
             "3xl": {
               "$type": "dimension",
-              "$value": "3.125rem",
+              "$value": "2.5rem",
               "$description": "{basis.text.font-size.max.3xl} * {basis.text.line-height.3xl}"
             },
             "4xl": {
               "$type": "dimension",
-              "$value": "3.90625rem",
+              "$value": "3.75rem",
               "$description": "{basis.text.font-size.max.4xl} * {basis.text.line-height.4xl}"
             }
           }
