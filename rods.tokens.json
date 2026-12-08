@@ -3946,11 +3946,11 @@
       "pointer-target": {
         "min-block-size": {
           "$type": "dimension",
-          "$value": "3rem"
+          "$value": "{rods.dimension.800}"
         },
         "min-inline-size": {
           "$type": "dimension",
-          "$value": "3rem"
+          "$value": "{rods.dimension.800}"
         }
       }
     },
