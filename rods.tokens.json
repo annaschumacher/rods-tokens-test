@@ -931,27 +931,27 @@
         "line-height": {
           "sm": {
             "$type": "lineHeights",
-            "$value": "171.4%"
+            "$value": "150%"
           },
           "md": {
             "$type": "lineHeights",
-            "$value": "175%"
+            "$value": "150%"
           },
           "lg": {
             "$type": "lineHeights",
-            "$value": "177.8%"
+            "$value": "125%"
           },
           "xl": {
             "$type": "lineHeights",
-            "$value": "140%"
+            "$value": "125%"
           },
           "2xl": {
             "$type": "lineHeights",
-            "$value": "133.3%"
+            "$value": "125%"
           },
           "3xl": {
             "$type": "lineHeights",
-            "$value": "128.6%"
+            "$value": "125%"
           },
           "4xl": {
             "$type": "lineHeights",
@@ -959,7 +959,7 @@
           },
           "xs": {
             "$type": "lineHeights",
-            "$value": "166.7%"
+            "$value": "150%"
           }
         }
       },
@@ -4973,7 +4973,7 @@
           },
           "line-height": {
             "$type": "lineHeights",
-            "$value": "150%"
+            "$value": "{basis.text.line-height.md}"
           },
           "active": {
             "background-color": {
@@ -6006,7 +6006,7 @@
         },
         "line-height": {
           "$type": "lineHeights",
-          "$value": "150%"
+          "$value": "{basis.text.line-height.md}"
         },
         "min-block-size": {
           "$type": "dimension",
