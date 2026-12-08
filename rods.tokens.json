@@ -2892,48 +2892,39 @@
             },
             "sm": {
               "$type": "dimension",
-              "$value": "{rods.dimension.100}",
-              "$description": "{basis.space.inline.min.sm} * 1.25"
+              "$value": "{rods.dimension.100}"
             },
             "md": {
               "$type": "dimension",
-              "$value": "{rods.dimension.300}",
-              "$description": "{basis.space.inline.min.md} * 1.25"
+              "$value": "{rods.dimension.300}"
             },
             "lg": {
               "$type": "dimension",
-              "$value": "{rods.dimension.400}",
-              "$description": "{basis.space.inline.min.lg} * 1.25"
+              "$value": "{rods.dimension.400}"
             },
             "xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.500}",
-              "$description": "{basis.space.inline.min.xl} * 1.25"
+              "$value": "{rods.dimension.500}"
             },
             "2xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.600}",
-              "$description": "{basis.space.inline.min.2xl} * 1.25"
+              "$value": "{rods.dimension.600}"
             },
             "3xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.700}",
-              "$description": "{basis.space.inline.min.3xl} * 1.25"
+              "$value": "{rods.dimension.700}"
             },
             "4xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.800}",
-              "$description": "{basis.space.inline.min.4xl} * 1.25"
+              "$value": "{rods.dimension.800}"
             },
             "5xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.900}",
-              "$description": "{basis.space.inline.min.5xl} * 1.25"
+              "$value": "{rods.dimension.900}"
             },
             "6xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.950}",
-              "$description": "{basis.space.inline.min.6xl} * 1.25"
+              "$value": "{rods.dimension.950}"
             }
           }
         },
@@ -3041,48 +3032,39 @@
             },
             "sm": {
               "$type": "dimension",
-              "$value": "{rods.dimension.100}",
-              "$description": "{basis.space.block.min.sm} * 1.25"
+              "$value": "{rods.dimension.100}"
             },
             "md": {
               "$type": "dimension",
-              "$value": "{rods.dimension.300}",
-              "$description": "{basis.space.block.min.md} * 1.25"
+              "$value": "{rods.dimension.300}"
             },
             "lg": {
               "$type": "dimension",
-              "$value": "{rods.dimension.400}",
-              "$description": "{basis.space.block.min.lg} * 1.25"
+              "$value": "{rods.dimension.400}"
             },
             "xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.500}",
-              "$description": "{basis.space.block.min.xl} * 1.25"
+              "$value": "{rods.dimension.500}"
             },
             "2xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.600}",
-              "$description": "{basis.space.block.min.2xl} * 1.25"
+              "$value": "{rods.dimension.600}"
             },
             "3xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.700}",
-              "$description": "{basis.space.block.min.3xl} * 1.25"
+              "$value": "{rods.dimension.700}"
             },
             "4xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.800}",
-              "$description": "{basis.space.block.min.4xl} * 1.25"
+              "$value": "{rods.dimension.800}"
             },
             "5xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.900}",
-              "$description": "{basis.space.block.min.5xl} * 1.25"
+              "$value": "{rods.dimension.900}"
             },
             "6xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.950}",
-              "$description": "{basis.space.block.min.6xl} * 1.25"
+              "$value": "{rods.dimension.950}"
             }
           }
         },
@@ -3237,48 +3219,39 @@
             },
             "sm": {
               "$type": "dimension",
-              "$value": "{rods.dimension.100}",
-              "$description": "{basis.space.column.min.sm} * 1.25"
+              "$value": "{rods.dimension.100}"
             },
             "md": {
               "$type": "dimension",
-              "$value": "{rods.dimension.300}",
-              "$description": "{basis.space.column.min.md} * 1.25"
+              "$value": "{rods.dimension.300}"
             },
             "lg": {
               "$type": "dimension",
-              "$value": "{rods.dimension.400}",
-              "$description": "{basis.space.column.min.lg} * 1.25"
+              "$value": "{rods.dimension.400}"
             },
             "xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.500}",
-              "$description": "{basis.space.column.min.xl} * 1.25"
+              "$value": "{rods.dimension.500}"
             },
             "2xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.600}",
-              "$description": "{basis.space.column.min.2xl} * 1.25"
+              "$value": "{rods.dimension.600}"
             },
             "3xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.700}",
-              "$description": "{basis.space.column.min.3xl} * 1.25"
+              "$value": "{rods.dimension.700}"
             },
             "4xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.800}",
-              "$description": "{basis.space.column.min.4xl} * 1.25"
+              "$value": "{rods.dimension.800}"
             },
             "5xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.950}",
-              "$description": "{basis.space.column.min.5xl} * 1.25"
+              "$value": "{rods.dimension.950}"
             },
             "6xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.px-200}",
-              "$description": "{basis.space.column.min.6xl} * 1.25"
+              "$value": "{rods.dimension.px-200}"
             }
           }
         },
@@ -3386,48 +3359,39 @@
             },
             "sm": {
               "$type": "dimension",
-              "$value": "{rods.dimension.100}",
-              "$description": "{basis.space.row.min.sm} * 1.25"
+              "$value": "{rods.dimension.100}"
             },
             "md": {
               "$type": "dimension",
-              "$value": "{rods.dimension.300}",
-              "$description": "{basis.space.row.min.md} * 1.25"
+              "$value": "{rods.dimension.300}"
             },
             "lg": {
               "$type": "dimension",
-              "$value": "{rods.dimension.400}",
-              "$description": "{basis.space.row.min.lg} * 1.25"
+              "$value": "{rods.dimension.400}"
             },
             "xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.500}",
-              "$description": "{basis.space.row.min.xl} * 1.25"
+              "$value": "{rods.dimension.500}"
             },
             "2xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.600}",
-              "$description": "{basis.space.row.min.2xl} * 1.25"
+              "$value": "{rods.dimension.600}"
             },
             "3xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.700}",
-              "$description": "{basis.space.row.min.3xl} * 1.25"
+              "$value": "{rods.dimension.700}"
             },
             "4xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.800}",
-              "$description": "{basis.space.row.min.4xl} * 1.25"
+              "$value": "{rods.dimension.800}"
             },
             "5xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.950}",
-              "$description": "{basis.space.row.min.5xl} * 1.25"
+              "$value": "{rods.dimension.950}"
             },
             "6xl": {
               "$type": "dimension",
-              "$value": "{rods.dimension.px-200}",
-              "$description": "{basis.space.row.min.6xl} * 1.25"
+              "$value": "{rods.dimension.px-200}"
             }
           }
         }
@@ -3523,48 +3487,39 @@
           },
           "4xs": {
             "$type": "dimension",
-            "$value": "{rods.dimension.100}",
-            "$description": "{basis.size.min.4xs} * 1.25"
+            "$value": "{rods.dimension.100}"
           },
           "3xs": {
             "$type": "dimension",
-            "$value": "{rods.dimension.300}",
-            "$description": "{basis.size.min.3xs} * 1.25"
+            "$value": "{rods.dimension.300}"
           },
           "2xs": {
             "$type": "dimension",
-            "$value": "{rods.dimension.500}",
-            "$description": "{basis.size.min.2xs} * 1.25"
+            "$value": "{rods.dimension.500}"
           },
           "xs": {
             "$type": "dimension",
-            "$value": "{rods.dimension.700}",
-            "$description": "{basis.size.min.xs} * 1.25"
+            "$value": "{rods.dimension.700}"
           },
           "sm": {
             "$type": "dimension",
-            "$value": "{rods.dimension.800}",
-            "$description": "{basis.size.min.sm} * 1.25"
+            "$value": "{rods.dimension.800}"
           },
           "md": {
             "$type": "dimension",
-            "$value": "{rods.dimension.900}",
-            "$description": "{basis.size.min.md} * 1.25"
+            "$value": "{rods.dimension.900}"
           },
           "lg": {
             "$type": "dimension",
-            "$value": "{rods.dimension.950}",
-            "$description": "{basis.size.min.lg} * 1.25"
+            "$value": "{rods.dimension.950}"
           },
           "xl": {
             "$type": "dimension",
-            "$value": "{rods.dimension.px-120}",
-            "$description": "{basis.size.min.xl} * 1.25"
+            "$value": "{rods.dimension.px-120}"
           },
           "2xl": {
             "$type": "dimension",
-            "$value": "{rods.dimension.px-200}",
-            "$description": "{basis.size.min.2xl} * 1.25"
+            "$value": "{rods.dimension.px-200}"
           }
         },
         "icon": {
