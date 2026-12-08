@@ -866,15 +866,49 @@
             },
             "lg": {
               "$type": "fontSizes",
-              "$value": "1.25rem"
+              "$value": "1.125rem"
             },
             "xl": {
               "$type": "fontSizes",
-              "$value": "1.5rem"
+              "$value": "1.25rem"
             },
             "2xl": {
               "$type": "fontSizes",
+              "$value": "1.5rem"
+            },
+            "3xl": {
+              "$type": "fontSizes",
               "$value": "1.75rem"
+            },
+            "4xl": {
+              "$type": "fontSizes",
+              "$value": "2rem"
+            },
+            "xs": {
+              "$type": "fontSizes",
+              "$value": "0.75rem"
+            }
+          },
+          "max": {
+            "sm": {
+              "$type": "fontSizes",
+              "$value": "0.875rem"
+            },
+            "md": {
+              "$type": "fontSizes",
+              "$value": "1rem"
+            },
+            "lg": {
+              "$type": "fontSizes",
+              "$value": "1.125rem"
+            },
+            "xl": {
+              "$type": "fontSizes",
+              "$value": "1.25rem"
+            },
+            "2xl": {
+              "$type": "fontSizes",
+              "$value": "1.5rem"
             },
             "3xl": {
               "$type": "fontSizes",
@@ -882,75 +916,50 @@
             },
             "4xl": {
               "$type": "fontSizes",
-              "$value": "2.5rem"
+              "$value": "3rem"
+            },
+            "xs": {
+              "$type": "fontSizes",
+              "$value": "0.75rem"
             }
           },
-          "max": {
-            "sm": {
-              "$type": "fontSizes",
-              "$value": "1.09375rem",
-              "$description": "{basis.text.font-size.min.sm} * 1.25"
-            },
-            "md": {
-              "$type": "fontSizes",
-              "$value": "1.25rem",
-              "$description": "{basis.text.font-size.min.md} * 1.25"
-            },
-            "lg": {
-              "$type": "fontSizes",
-              "$value": "1.5625rem",
-              "$description": "{basis.text.font-size.min.lg} * 1.25"
-            },
-            "xl": {
-              "$type": "fontSizes",
-              "$value": "1.875rem",
-              "$description": "{basis.text.font-size.min.xl} * 1.25"
-            },
-            "2xl": {
-              "$type": "fontSizes",
-              "$value": "2.1875rem",
-              "$description": "{basis.text.font-size.min.2xl} * 1.25"
-            },
-            "3xl": {
-              "$type": "fontSizes",
-              "$value": "2.5rem",
-              "$description": "{basis.text.font-size.min.3xl} * 1.25"
-            },
-            "4xl": {
-              "$type": "fontSizes",
-              "$value": "3.125rem",
-              "$description": "{basis.text.font-size.min.4xl} * 1.25"
-            }
+          "xs": {
+            "$type": "fontSizes",
+            "$value": "{basis.text.font-size.min.xs}"
           }
         },
         "line-height": {
           "sm": {
             "$type": "lineHeights",
-            "$value": "150%"
+            "$value": "171.4%"
           },
           "md": {
             "$type": "lineHeights",
-            "$value": "150%"
+            "$value": "175%"
           },
           "lg": {
             "$type": "lineHeights",
-            "$value": "125%"
+            "$value": "177.8%"
           },
           "xl": {
             "$type": "lineHeights",
-            "$value": "125%"
+            "$value": "140%"
           },
           "2xl": {
             "$type": "lineHeights",
-            "$value": "125%"
+            "$value": "133.3%"
           },
           "3xl": {
             "$type": "lineHeights",
-            "$value": "125%"
+            "$value": "128.6%"
           },
           "4xl": {
             "$type": "lineHeights",
             "$value": "125%"
+          },
+          "xs": {
+            "$type": "lineHeights",
+            "$value": "166.7%"
           }
         }
       },
@@ -4964,7 +4973,7 @@
           },
           "line-height": {
             "$type": "lineHeights",
-            "$value": "{basis.text.line-height.md}"
+            "$value": "150%"
           },
           "active": {
             "background-color": {
@@ -5997,7 +6006,7 @@
         },
         "line-height": {
           "$type": "lineHeights",
-          "$value": "{basis.text.line-height.md}"
+          "$value": "150%"
         },
         "min-block-size": {
           "$type": "dimension",
@@ -9767,7 +9776,7 @@
           },
           "font-size": {
             "$type": "fontSizes",
-            "$value": "{rods.typography.scale.3xl.font-size}"
+            "$value": "{basis.text.font-size.4xl}"
           },
           "font-weight": {
             "$type": "fontWeights",
@@ -9775,7 +9784,7 @@
           },
           "line-height": {
             "$type": "lineHeights",
-            "$value": "{rods.typography.scale.3xl.line-height}"
+            "$value": "{basis.text.line-height.4xl}"
           },
           "margin-block-end": {
             "$type": "dimension",
@@ -9799,7 +9808,7 @@
           },
           "font-size": {
             "$type": "fontSizes",
-            "$value": "{rods.typography.scale.5xl.font-size}"
+            "$value": "{basis.text.font-size.3xl}"
           },
           "font-weight": {
             "$type": "fontWeights",
@@ -9807,7 +9816,7 @@
           },
           "line-height": {
             "$type": "lineHeights",
-            "$value": "{rods.typography.scale.5xl.line-height}"
+            "$value": "{basis.text.line-height.3xl}"
           },
           "margin-block-end": {
             "$type": "dimension",
@@ -9831,7 +9840,7 @@
           },
           "font-size": {
             "$type": "fontSizes",
-            "$value": "{rods.typography.scale.4xl.font-size}"
+            "$value": "{basis.text.font-size.2xl}"
           },
           "font-weight": {
             "$type": "fontWeights",
@@ -9839,7 +9848,7 @@
           },
           "line-height": {
             "$type": "lineHeights",
-            "$value": "{rods.typography.scale.4xl.line-height}"
+            "$value": "{basis.text.line-height.2xl}"
           },
           "margin-block-end": {
             "$type": "dimension",
@@ -9863,7 +9872,7 @@
           },
           "font-size": {
             "$type": "fontSizes",
-            "$value": "{basis.text.font-size.lg}"
+            "$value": "{basis.text.font-size.xl}"
           },
           "font-weight": {
             "$type": "fontWeights",
@@ -9871,7 +9880,7 @@
           },
           "line-height": {
             "$type": "lineHeights",
-            "$value": "{basis.text.line-height.lg}"
+            "$value": "{basis.text.line-height.xl}"
           },
           "margin-block-end": {
             "$type": "dimension",
@@ -9976,6 +9985,16 @@
           "1": {
             "font-size": {
               "$type": "fontSizes",
+              "$value": "{basis.text.font-size.4xl}"
+            },
+            "line-height": {
+              "$type": "lineHeights",
+              "$value": "{basis.text.line-height.4xl}"
+            }
+          },
+          "2": {
+            "font-size": {
+              "$type": "fontSizes",
               "$value": "{basis.text.font-size.3xl}"
             },
             "line-height": {
@@ -9983,7 +10002,7 @@
               "$value": "{basis.text.line-height.3xl}"
             }
           },
-          "2": {
+          "3": {
             "font-size": {
               "$type": "fontSizes",
               "$value": "{basis.text.font-size.2xl}"
@@ -9993,7 +10012,7 @@
               "$value": "{basis.text.line-height.2xl}"
             }
           },
-          "3": {
+          "4": {
             "font-size": {
               "$type": "fontSizes",
               "$value": "{basis.text.font-size.xl}"
@@ -10001,16 +10020,6 @@
             "line-height": {
               "$type": "lineHeights",
               "$value": "{basis.text.line-height.xl}"
-            }
-          },
-          "4": {
-            "font-size": {
-              "$type": "fontSizes",
-              "$value": "{basis.text.font-size.lg}"
-            },
-            "line-height": {
-              "$type": "lineHeights",
-              "$value": "{basis.text.line-height.lg}"
             }
           },
           "5": {
@@ -10050,7 +10059,7 @@
         },
         "font-size": {
           "$type": "fontSizes",
-          "$value": "{basis.text.font-size.3xl}"
+          "$value": "{basis.text.font-size.4xl}"
         },
         "font-weight": {
           "$type": "fontWeights",
@@ -10058,7 +10067,7 @@
         },
         "line-height": {
           "$type": "lineHeights",
-          "$value": "{basis.text.line-height.3xl}"
+          "$value": "{basis.text.line-height.4xl}"
         },
         "margin-block-end": {
           "$type": "dimension",
@@ -10086,7 +10095,7 @@
         },
         "font-size": {
           "$type": "fontSizes",
-          "$value": "{basis.text.font-size.2xl}"
+          "$value": "{basis.text.font-size.3xl}"
         },
         "font-weight": {
           "$type": "fontWeights",
@@ -10094,7 +10103,7 @@
         },
         "line-height": {
           "$type": "lineHeights",
-          "$value": "{basis.text.line-height.2xl}"
+          "$value": "{basis.text.line-height.3xl}"
         },
         "margin-block-end": {
           "$type": "dimension",
@@ -10122,7 +10131,7 @@
         },
         "font-size": {
           "$type": "fontSizes",
-          "$value": "{basis.text.font-size.xl}"
+          "$value": "{basis.text.font-size.2xl}"
         },
         "font-weight": {
           "$type": "fontWeights",
@@ -10130,7 +10139,7 @@
         },
         "line-height": {
           "$type": "lineHeights",
-          "$value": "{basis.text.line-height.xl}"
+          "$value": "{basis.text.line-height.2xl}"
         },
         "margin-block-end": {
           "$type": "dimension",
@@ -10158,7 +10167,7 @@
         },
         "font-size": {
           "$type": "fontSizes",
-          "$value": "{basis.text.font-size.lg}"
+          "$value": "{basis.text.font-size.xl}"
         },
         "font-weight": {
           "$type": "fontWeights",
@@ -10166,7 +10175,7 @@
         },
         "line-height": {
           "$type": "lineHeights",
-          "$value": "{basis.text.line-height.lg}"
+          "$value": "{basis.text.line-height.xl}"
         },
         "margin-block-end": {
           "$type": "dimension",
