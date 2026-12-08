@@ -8954,7 +8954,7 @@
         "caption": {
           "color": {
             "$type": "color",
-            "$value": "{rods.color.gray.tint-02}"
+            "$value": "{basis.color.default.color-subtle}"
           },
           "font-size": {
             "$type": "fontSizes",
