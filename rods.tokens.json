@@ -717,7 +717,7 @@
           },
           "semi-bold": {
             "$type": "fontWeights",
-            "$value": "SemiBold"
+            "$value": ""
           },
           "bold": {
             "$type": "fontWeights",
