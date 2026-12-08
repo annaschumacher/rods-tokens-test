@@ -992,10 +992,6 @@
           "$value": "0",
           "$type": "dimension"
         },
-        "px-1": {
-          "$value": "0.0625rem",
-          "$type": "dimension"
-        },
         "px-21": {
           "$value": "1.3125rem",
           "$type": "dimension"
@@ -3645,7 +3641,7 @@
         },
         "sm": {
           "$type": "dimension",
-          "$value": "{rods.dimension.px-1}"
+          "$value": "0.0625rem"
         },
         "md": {
           "$type": "dimension",
