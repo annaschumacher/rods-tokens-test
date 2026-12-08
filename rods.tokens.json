@@ -4865,7 +4865,7 @@
       "button": {
         "border-radius": {
           "$type": "dimension",
-          "$value": "{basis.border-radius.md}"
+          "$value": "{basis.border-radius.none}"
         },
         "column-gap": {
           "$type": "dimension",
@@ -5969,7 +5969,7 @@
         },
         "border-radius": {
           "$type": "dimension",
-          "$value": "{basis.border-radius.md}"
+          "$value": "{basis.border-radius.none}"
         },
         "border-width": {
           "$type": "dimension",
