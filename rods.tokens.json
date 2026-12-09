@@ -4478,7 +4478,7 @@
             "$value": "{basis.space.none}"
           },
           "size": {
-            "$type": "sizing",
+            "$type": "dimension",
             "$value": "{basis.size.icon.md}"
           },
           "color": {
