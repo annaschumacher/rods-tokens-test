@@ -1035,6 +1035,11 @@
         "125": {
           "$value": "125%",
           "$type": "lineHeights"
+        },
+        "28": {
+          "$value": "1.75rem",
+          "$type": "lineHeights",
+          "$description": "28px"
         }
       }
     }
@@ -1199,7 +1204,7 @@
           },
           "md": {
             "$type": "lineHeights",
-            "$value": "{rods.line-height.150}"
+            "$value": "{rods.line-height.28}"
           },
           "lg": {
             "$type": "lineHeights",
