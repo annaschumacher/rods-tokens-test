@@ -3968,15 +3968,9 @@
           "$value": "{rods.dimension.800}"
         }
       }
-    },
-    "denhaag": {
-      "focus": {
-        "border": {
-          "$value": "1px solid {rods.color.base.black}",
-          "$type": "other"
-        }
-      }
-    },
+    }
+  },
+  "components/utrecht-gedeeld": {
     "utrecht": {
       "action": {
         "busy": {
@@ -4196,6 +4190,16 @@
             "$value": "40px",
             "$type": "dimension"
           }
+        }
+      }
+    }
+  },
+  "components/denhaag-gedeeld": {
+    "denhaag": {
+      "focus": {
+        "border": {
+          "$value": "1px solid {rods.color.base.black}",
+          "$type": "other"
         }
       }
     }
@@ -18661,6 +18665,8 @@
     "tokenSetOrder": [
       "brand",
       "common",
+      "components/utrecht-gedeeld",
+      "components/denhaag-gedeeld",
       "components/accordion",
       "components/action-group",
       "components/alert",
